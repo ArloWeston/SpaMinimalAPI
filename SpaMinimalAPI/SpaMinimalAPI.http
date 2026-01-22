@@ -1,0 +1,14 @@
+@SpaMinimalAPI_HostAddress = http://localhost:5143
+
+GET {{SpaMinimalAPI_HostAddress}}/contacts/2
+Accept: application/json
+
+###
+
+GET {{SpaMinimalAPI_HostAddress}}/todo/5
+Accept: application/json
+
+###
+
+GET {{SpaMinimalAPI_HostAddress}}/weather/2
+Accept: application/json
